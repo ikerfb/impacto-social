@@ -1,0 +1,102 @@
+=====================================================
+  IMPACTO SOCIAL — Plataforma de Impacto Social
+  Instrucciones de Instalación y Uso
+=====================================================
+
+REQUISITOS
+----------
+- Servidor web con PHP 7.4+ (recomendado PHP 8.0+)
+- MySQL 5.7+ o MariaDB 10.3+
+- XAMPP, WAMP, MAMP o similar para uso local
+
+=====================================================
+INSTALACIÓN
+=====================================================
+1. Copia la carpeta "proyecto_impacto" dentro de tu
+   servidor web (ej: htdocs en XAMPP, www en WAMP).
+
+2. Abre en el navegador:
+   http://localhost/proyecto_impacto/install.php
+
+3. Completa el formulario con tus datos de MySQL:
+   - Host: localhost
+   - Usuario: root
+   - Contraseña: (vacía en XAMPP por defecto)
+   - Base de datos: impacto_social
+
+4. Haz clic en "Instalar Ahora".
+   El script creará la BD, las tablas y los datos.
+
+5. ¡Listo! Elimina install.php por seguridad.
+
+=====================================================
+CREDENCIALES DE ACCESO
+=====================================================
+Usuario Normal:
+  Email:      usuario@impacto.org
+  Contraseña: user123
+
+Administrador:
+  Email:      admin@impacto.org
+  Contraseña: admin123
+
+Super Administrador:
+  Email:      superadmin@impacto.org
+  Contraseña: admin123
+
+=====================================================
+ESTRUCTURA DE ARCHIVOS
+=====================================================
+proyecto_impacto/
+├── index.php          → Página principal (inicio)
+├── login.php          → Login / Registro
+├── panel.php          → Panel de gestión
+├── proyecto.php       → Vista de proyecto
+├── resultados.php     → Pantalla de resultados
+├── install.php        → Instalador automático
+├── config/
+│   └── db.php         → Configuración BD
+├── api/
+│   ├── auth.php       → Autenticación
+│   ├── projects.php   → CRUD proyectos
+│   ├── activities.php → CRUD actividades
+│   ├── metrics.php    → Métricas
+│   ├── users.php      → Usuarios / Líderes
+│   ├── testimonials.php → Testimonios
+│   └── hours.php      → Horas de servicio
+├── css/
+│   └── style.css      → Estilos globales
+├── js/
+│   └── main.js        → JavaScript principal
+├── includes/
+│   ├── header.php     → Cabecera común
+│   └── footer.php     → Pie de página
+└── uploads/           → Archivos subidos
+
+
+=====================================================
+ROLES Y PERMISOS
+=====================================================
+USUARIO    → Ver proyectos inscritos, timeline,
+             calendario (solo lectura)
+
+ADMIN      → Todo lo anterior + crear/editar proyectos,
+             publicar actividades, guardar métricas,
+             subir fotos/videos, gestionar horas
+             de servicio y testimonios, personalizar
+
+SUPERADMIN → Todo lo anterior + eliminar proyectos,
+             gestionar usuarios y roles,
+             restaurar proyectos descartados
+
+=====================================================
+NOTAS TÉCNICAS
+=====================================================
+- Las contraseñas se almacenan con bcrypt (seguro)
+- El instalador genera hashes correctos automáticamente
+- Las API responden en formato JSON
+- Usa Chart.js para todas las gráficas
+- Diseño responsive (mobile-friendly)
+- Sin frameworks externos (PHP puro + vanilla JS)
+
+=====================================================

@@ -1,0 +1,9 @@
+# Archivos que suben los usuarios (fotos, videos, documentos): no se versionan
+uploads/**
+!uploads/*/
+!uploads/*/.gitkeep
+
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
